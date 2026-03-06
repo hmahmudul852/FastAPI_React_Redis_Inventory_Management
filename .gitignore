@@ -1,0 +1,9 @@
+.pytest_cache
+inventory/__pycache__
+inventory/.env
+payment/__pycache__
+payment/.env
+tests/__pycache__
+inventory-frontend/build
+inventory-frontend/node_modules
+inventory-frontend/.env.example
